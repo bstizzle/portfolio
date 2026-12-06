@@ -29,7 +29,7 @@ export const site = {
   about: {
     paragraphs: [
       'I am an engineer and researcher working on audio applications: sonic interaction, embedded system design, accessibility and hearing research, digital signal processing, and more. I hold an MSc in Sound & Music Computing from Aalborg University and a BM in Music Technology from New York University. In between, I spent three years as a software engineer at Capgemini.',
-      'My recent work focuses on physical modeling, machine learning, and real-time interaction with procedural audio. For my master\'s thesis I built a pipeline that uses physics-informed machine learning to tune a physical modeling synthesizer against recordings of real instruments. The resulting digital twins can be played in VR through hand tracking. I have published work at conferences including MOCO (Movement and Computing) and ISMAR (International Symposium on Mixed and Augmented Reality).',
+      'My recent work focuses on physical modeling, machine learning, and real-time interaction with procedural audio. For my master\'s thesis I built a pipeline that uses physics-informed machine learning to tune a physical modeling synthesizer against recordings of real instruments. The resulting digital musical instruments can be played in VR through hand tracking. I have published work at conferences including MOCO (Movement and Computing) and ISMAR (International Symposium on Mixed and Augmented Reality).',
       {
         heading: 'Focus areas',
         bullets: [
@@ -66,7 +66,7 @@ export const site = {
       title: 'Research Assistant',
       company: 'Aalborg University',
       summary:
-        'Research and development across noise handling and hearing protection, embedded software, and machine learning, plus grant writing for national and international funding calls.',
+        'Research and development across sound and music interaction, noise handling and hearing protection, embedded software, and machine learning, plus grant writing for national and international funding calls.',
       highlights: [
         'Contribute to research spanning noise handling and hearing protection, embedded software, and machine learning algorithms',
         'Research and write grant proposals for national and international funding calls',
@@ -93,7 +93,7 @@ export const site = {
       title: 'Product Development Intern',
       company: 'Audio Modeling',
       summary:
-        'Research and development of professional digital musical instruments for an Italian virtual instrument company (remote).',
+        'Research and development of professional digital musical instruments for an Italian virtual instrument company.',
       highlights: [
         'Developed a highly expressive acoustic guitar VST3 plugin using digital waveguide synthesis and other DSP techniques',
         'Implemented the instrument in C++ with JUCE',
@@ -259,7 +259,7 @@ export const site = {
   contact: {
     email: 'stein.benjamin.m@gmail.com',
     // TODO: add your GitHub profile URL (not found in CV or LinkedIn)
-    github: 'https://github.com/',
+    //github: 'https://github.com/',
     linkedin: 'https://www.linkedin.com/in/benjamin-m-stein/',
   },
 } as const;
