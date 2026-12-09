@@ -123,6 +123,7 @@ export const site = {
       summary:
         'Master\'s thesis: an end-to-end system that turns audio recordings of a musical instrument into a playable digital twin, motivated by museums\' difficulty in conveying the sound of instruments too fragile or rare to handle.',
       solution:
+        'Combined a body impulse-response extractor, a machine-learning optimizer that uses differentiable DSP to estimate physical model parameters from audio, and a VR tool where the instruments are played through expressively mapped hand-tracking gestures. Built around recordings gifted by the Seikilo Museum of Ancient Music.',
       impact:
         'Each component was evaluated objectively and perceptually. The impulse-response extractor convincingly reproduced the target body, and the VR tool met the usability benchmark for an average system, with its sound a clear strength. The result is a workable foundation for bringing real instruments into interactive digital form.',
       // TODO: replace with your YouTube/Vimeo embed URL
